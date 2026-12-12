@@ -16,8 +16,10 @@ SRC = ROOT / "src"
 OUT = ROOT / "public"
 SITE = json.loads((SRC / "site.json").read_text())
 BASE = SITE["base_url"]
-SERVICES = json.loads((SRC / "services.json").read_text()) if (SRC / "services.json").exists() else []
-SVC = {x["slug"]: x for x in SERVICES}
+SERVICES_ALL = json.loads((SRC / "services.json").read_text()) if (SRC / "services.json").exists() else []
+SVC = {x["slug"]: x for x in SERVICES_ALL}
+# Top-level services only; sub-services (with a "parent") show on their parent page and in related cards.
+SERVICES = [x for x in SERVICES_ALL if not x.get("parent")]
 # Later builds add these modules (locations and guides). The build runs without them.
 try:
     import states  # noqa: E402  state hub pages
@@ -83,7 +85,7 @@ def svc_cards(slugs, pages_by_path, heading_level=3):
     out = []
     for slug in slugs:
         x = SVC[slug]
-        path = f"/services/{slug}/"
+        path = x.get("path") or f"/services/{slug}/"
         title = esc(x["name"])
         h = f'<a href="{path}">{title}</a>' if path in pages_by_path else title
         out.append(f'<div class="card"><h{heading_level}>{h}</h{heading_level}><p>{esc(x["card"])}</p></div>')

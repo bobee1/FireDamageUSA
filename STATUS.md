@@ -25,7 +25,13 @@ Last updated: 2026-12-11
 - Home page now links nine major cities, Nashville included; nearby-city links now connect both batches.
 - **Checks:** audit PASS 0 issues (134 pages); reading grade ≤ 9 and no repeated paragraphs; site audit clean (every city has 6+ inbound links); no overflow or console errors at 360/768/1280.
 
-## Current — Audit A1 (2026-12-11): review of all live pages
+## Current — Build 7A-1 (2026-12-12): 6 new service pages
+- **Pages:** Emergency Fire Damage Response, Water Removal After a Fire (target "fire and water damage restoration", 2.9K/mo), Insurance Claim Support ("fire damage insurance claim"), Kitchen/Electrical/Puff-Back Fire Restoration, Fire Damage Inspection and Assessment, and the first sub-service page, Emergency Board-Up (`/services/board-up-and-roof-tarping/emergency-board-up/`, 1.3K/mo).
+- **Length set by competitors** (main-content words, ours vs ranking pages): emergency 1,852 vs 625–1,408; water 1,913 vs 1,888; insurance 1,900 vs 1,868; kitchen/electrical 1,796 vs 1,292; inspection 3,176 vs 3,164; emergency board-up 1,685 vs 206–1,651.
+- **Images:** 6 new Pexels photos as WebP. **Links:** home, 5 service pages and 6 guides now point to the new pages. Services hub, footer and sidebar list all 13 services.
+- **Checks:** audit PASS, FK 6.2–7.6, site audit clean, Lighthouse 100 on new pages, no overflow at 360–1280. Site total: 140 pages.
+
+## Previous — Audit A1 (2026-12-11): review of all live pages
 - Site is **live at https://sootmend.us** (Cloudflare). HTTPS, HSTS, security headers, real 404s, indexable, sitemap with 133 URLs.
 - **Word count by SERP:** competitor pages were measured for 22 keywords (`research/17`, `research/18`), and the Semrush Writing Assistant was run on the home page (target 1,762 words). Content was added where rivals cover more: home (water, mold and belongings), soot removal (5-step DIY method), smoke odor removal (now also "smoke smell removal", plus a sprays and home remedies section), commercial (site containment), board-up, and the smoke damage and soot guides. The contents page title and H1 now include "Restoration".
 - **Bug fixed:** illustration text was duplicated in inline SVGs. Figures are now picture files. Home mobile Lighthouse 96 → 100, TBT 230 → 30 ms.
@@ -43,7 +49,7 @@ Last updated: 2026-12-11
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |
-| 7 (option A) | Services: new hubs (Emergency Response, Water Removal After a Fire, Insurance Claim Support, Specialty, Inspection) and the top 10 sub-pages from the plan. | Choose A or B |
+| 7A-2 | Next 6 service sub-pages: roof tarping service, structural drying, fire damage reconstruction, house fire cleanup, pack-out services, + 1 | — |
 | 7 (option B) | Locations: full ZIP lists and more neighborhoods on city pages, city lists on state pages, Wave 2 cities from the places workbook. | Choose A or B |
 | 8+ | Cities 51–62, then suburbs scored from a second Semrush pull, 25 at a time, once 70%+ of Wave 1 is indexed. | Search Console access |
 | Launch | Buy sootmend.us, Cloudflare Pages project, real toll-free number, email, Resend keys, Search Console + analytics. | Domain, number, email, Resend key |

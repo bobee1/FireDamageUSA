@@ -89,5 +89,47 @@
   "alt": "Firefighters spraying water on the smoking ruins of a burned building",
   "source": "https://www.pexels.com/photo/942560/",
   "used_on": "/locations/"
+ },
+ {
+  "id": 6811501,
+  "slug": "fire-engine-ready-in-firehouse-bay-6811501",
+  "alt": "Fire engine parked in an open red firehouse bay, ready to respond",
+  "source": "https://www.pexels.com/photo/6811501/",
+  "used_on": "/services/emergency-fire-damage-response/"
+ },
+ {
+  "id": 3013676,
+  "slug": "firefighter-spraying-water-from-hose-3013676",
+  "alt": "Firefighter in full gear spraying a strong stream of water from a hose",
+  "source": "https://www.pexels.com/photo/3013676/",
+  "used_on": "/services/water-removal-after-a-fire/"
+ },
+ {
+  "id": 7731332,
+  "slug": "hands-reviewing-home-insurance-claim-form-7731332",
+  "alt": "Hands holding a home insurance form on a clipboard",
+  "source": "https://www.pexels.com/photo/7731332/",
+  "used_on": "/services/insurance-claim-support/"
+ },
+ {
+  "id": 13630440,
+  "slug": "pan-fire-on-gas-stove-13630440",
+  "alt": "Flames rising from a frying pan on a gas stove burner",
+  "source": "https://www.pexels.com/photo/13630440/",
+  "used_on": "/services/specialty-fire-restoration/"
+ },
+ {
+  "id": 8293667,
+  "slug": "inspector-in-hard-hat-checking-front-door-8293667",
+  "alt": "Inspector in a hard hat and safety vest checking a front door with a clipboard",
+  "source": "https://www.pexels.com/photo/8293667/",
+  "used_on": "/services/fire-damage-inspection/"
+ },
+ {
+  "id": 12562603,
+  "slug": "worker-drilling-at-a-window-opening-12562603",
+  "alt": "Worker using a drill at a wall opening where a window was removed",
+  "source": "https://www.pexels.com/photo/12562603/",
+  "used_on": "/services/board-up-and-roof-tarping/emergency-board-up/"
  }
 ]

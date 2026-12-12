@@ -77,4 +77,13 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 71 | 2026-12-11 | A1 | Bug: duplicated inline SVG figure text on home and About moved to /img/illus/ picture files | Done | Home mobile Lighthouse 96 → 100 |
 | 72 | 2026-12-11 | A1 | Checks: on-page SEO crawl, live headers/404/redirects, Lighthouse, 133 pages x 4 widths, audit PASS, FK ≤ 9 | Done | `docs/SITE-AUDIT-2026-12-11.md` |
 | 73 | 2026-12-11 | A1 | STATUS.md and register updated; committed and pushed | Done | Branch `main` |
-| 74 | — | 7 | Build 7 choice: service hubs and sub-pages, or full ZIP lists, neighborhoods and Wave 2 cities | Planned | Owner decision |
+| 74 | 2026-12-12 | 7A-1 | Owner chose Build 7A, split into two parts of 6 pages each | Done | — |
+| 75 | 2026-12-12 | 7A-1 | Semrush SERP top 10 for 6 target keywords; competitor pages measured (word count, terms) | Done | `research/17`, `research/18` (`_build7a1`) |
+| 76 | 2026-12-12 | 7A-1 | 6 Pexels photos cropped 3:2, WebP 1200 + 800 px (all < 110 KB) | Done | IDs 6811501, 3013676, 7731332, 13630440, 8293667, 12562603 |
+| 77 | 2026-12-12 | 7A-1 | 5 new service hubs: emergency response, water removal, insurance claim support, kitchen/electrical/puff-back fires, inspection | Done | `src/pages/services/` |
+| 78 | 2026-12-12 | 7A-1 | First sub-service page: emergency board-up under board-up and roof tarping; build supports sub-services | Done | `src/services.json`, `build.py` |
+| 79 | 2026-12-12 | 7A-1 | Internal links from home, 5 service pages and 6 guides to the new pages | Done | — |
+| 80 | 2026-12-12 | 7A-1 | Audit rule: service length now set per page from competitors (cap 3,300) | Done | `scripts/audit.py` |
+| 81 | 2026-12-12 | 7A-1 | Checks: audit PASS, FK 6.2–7.6, site audit clean, 139 pages x 4 widths, Lighthouse 100 | Done | 140 pages |
+| 82 | 2026-12-12 | 7A-1 | STATUS.md and register updated; committed and pushed | Done | Branch `main` |
+| 83 | — | 7A-2 | Next 6 pages: roof tarping service, structural drying, fire damage reconstruction, house fire cleanup, pack-out services, + 1 | Planned | Next build |
