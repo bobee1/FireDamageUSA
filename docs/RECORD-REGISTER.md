@@ -65,4 +65,10 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 59 | 2026-11-19 | 6b | Home page links nine cities; nearby links span both batches | Done | — |
 | 60 | 2026-11-19 | 6b | Checks: audit 0 issues, FK ≤ 9, site audit clean, responsive 360/768/1280 | Done | 134 pages |
 | 61 | 2026-11-19 | 6b | STATUS.md and register updated; committed and pushed | Done | Branch `main` |
-| 62 | — | 7 | Cities 51–62, then suburbs from a second Semrush pull | Planned | Next build |
+| 62 | 2026-12-11 | R1 | Full fire damage service list: 23 service groups with micro- and nano-services | Done | `research/14-service-taxonomy.md` |
+| 63 | 2026-12-11 | R1 | US places with 5,000+ people: 8,527 places; 2020 Census vs ACS 2020–24 vs PEP Vintage 2025 | Done | `research/13-us-places-5000-plus.xlsx` |
+| 64 | 2026-12-11 | R1 | Semrush bulk volumes (US) for 269 service keywords, 3 runs in the built-in browser | Done | `research/16-service-keywords-semrush-2026-12-11.csv` |
+| 65 | 2026-12-11 | R1 | Service-page plan: 23 hubs scored; 10 dedicated sub-pages, 43 guides, adjacent trades flagged | Done | `research/15-service-page-plan.xlsx` |
+| 66 | 2026-12-11 | R1 | Gap review: 0 sub-service pages; city pages show 6 sample ZIPs and 8–9 neighborhoods; no county pages | Done | STATUS.md "Coming" table |
+| 67 | 2026-12-11 | R1 | STATUS.md and register updated; committed and pushed | Done | Branch `main` |
+| 68 | — | 7 | Build 7 choice: service hubs and sub-pages, or full ZIP lists, neighborhoods and Wave 2 cities | Planned | Owner decision |

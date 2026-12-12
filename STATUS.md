@@ -4,7 +4,7 @@ Nationwide fire, smoke and soot damage restoration site. Brand **SootMend**, dom
 Plan: "Nationwide Fire Damage Local Services Site — Build Plan" (Claude doc). Rules: "Local Service Site SEO Criteria & AI Prompt" and "Blog Post Criteria & SEO Writing Prompt".
 Full step log: [docs/RECORD-REGISTER.md](docs/RECORD-REGISTER.md).
 
-Last updated: 2026-11-19
+Last updated: 2026-12-11
 
 ## Previous
 - Plan written and approved (2026-11-16): one national brand, Home → State → City structure, wave rollout, Cloudflare hosting.
@@ -17,16 +17,28 @@ Last updated: 2026-11-19
 - Build 5 — Guides hub, 12 guides and glossary (done): 12 guides (1,368–1,786 words) with branded images, 55-term glossary with auto-links, briefs in `docs/guide-briefs.md`.
 - Build 6 — Wave 1 city pages, batch 1 (done): 25 cities (Denver to Salt Lake City) built by `metros.py`; city heating fuel and county FEMA fire data in `research/10`–`12`; city links on state pages, hub and home.
 
-## Current — Build 6b: Wave 1 city pages, batch 2 (done)
+- Build 6b — Wave 1 city pages, batch 2 (done): cities 26–50; all 50 Wave 1 cities live; 134 pages, audit 0 issues.
+
+## Archived — Build 6b detail
 - **25 more city pages** (Wave 1 ranks 26–50): Baton Rouge, New York, Fort Worth, Nashville, Durham, Orlando, Philadelphia, Las Vegas, Indianapolis, Portland (OR), Omaha, Louisville, Cleveland, Aurora, Tucson, Boise, Madison, Reno, Miami, Wichita, Baltimore, Memphis, Pittsburgh, Long Beach and Gilbert. All 50 Wave 1 cities are now live.
 - Copy in `scripts/metro_content/batch2.py`, with local fire history where it applies: the 2022 Fairmount rowhouse fire (Philadelphia), the 2022 Stricker Street vacant rowhouse fire (Baltimore), the Caughlin and Washoe Drive fires (Reno), the Aspen and Bighorn fires (Tucson), the 2016 Table Rock Fire (Boise), the 2020 Labor Day fires (Portland), e-bike battery fires and oil heat (New York).
 - Home page now links nine major cities, Nashville included; nearby-city links now connect both batches.
 - **Checks:** audit PASS 0 issues (134 pages); reading grade ≤ 9 and no repeated paragraphs; site audit clean (every city has 6+ inbound links); no overflow or console errors at 360/768/1280.
 
+## Current — Research session R1 (2026-12-11, no page changes)
+- **Service list:** 23 fire damage service groups with micro- and nano-services (`research/14-service-taxonomy.md`).
+- **Places with 5,000+ people:** 8,527 US places compared across the 2020 Census, ACS 2020–24 and PEP Vintage 2025 (`research/13-us-places-5000-plus.xlsx`).
+- **Semrush service volumes:** 269 keywords, US database (`research/16-...csv`). Live pages already target most demand; strongest unbuilt sub-pages: smoke smell removal (3,600), smoke damage cleanup (2,400), emergency board up (1,300), structural drying (880), fire damage reconstruction (720). Adjacent trades (mold, duct cleaning, dryer vent, chimney) are mostly non-fire demand.
+- **Service-page plan:** `research/15-service-page-plan.xlsx`, with 10 dedicated sub-pages, 5–6 new hubs and 43 guide topics.
+- **Gaps found:** no sub-service pages; city pages list 6 sample ZIPs (not full lists) and 8–9 neighborhoods; state pages have no neighborhoods; no county pages; 50 of 8,527 places have pages.
+- Site unchanged: 133 pages + 404.
+
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |
-| 7+ | Cities 51–62, then suburbs scored from a second Semrush pull, 25 at a time, once 70%+ of Wave 1 is indexed. | Search Console access |
+| 7 (option A) | Services: new hubs (Emergency Response, Water Removal After a Fire, Insurance Claim Support, Specialty, Inspection) and the top 10 sub-pages from the plan. | Choose A or B |
+| 7 (option B) | Locations: full ZIP lists and more neighborhoods on city pages, city lists on state pages, Wave 2 cities from the places workbook. | Choose A or B |
+| 8+ | Cities 51–62, then suburbs scored from a second Semrush pull, 25 at a time, once 70%+ of Wave 1 is indexed. | Search Console access |
 | Launch | Buy sootmend.us, Cloudflare Pages project, real toll-free number, email, Resend keys, Search Console + analytics. | Domain, number, email, Resend key |
 
 ## Open items

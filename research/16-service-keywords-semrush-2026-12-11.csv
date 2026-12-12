@@ -1,0 +1,269 @@
+keyword,intent,volume,kd,cpc,competition,results,updated
+fire damage restoration,n/a,"110,000",35,23.54,0.33,41,3 weeks
+fire damage restoration near me,Transactional,"49,500",26,26.40,0.01,114,3 weeks
+fire restoration,n/a,"18,100",53,27.62,0.45,34,2 weeks
+emergency roof repair,Commercial,"14,800",8,30.24,0.17,188,2 weeks
+water extraction,n/a,"12,100",17,22.10,0.88,39,3 weeks
+dry ice blasting,Informational,"9,900",15,1.17,0.99,166,2 weeks
+fire damage,Commercial,"9,900",39,22.08,0.06,103,2 weeks
+smoke damage restoration,Commercial,"9,900",21,23.84,0.09,141,3 weeks
+fire damage cleanup,Commercial,"8,100",16,15.74,0.06,125,2 weeks
+smoke damage,Informational,"8,100",10,14.06,0.08,126,Last week
+water extraction services,n/a,"6,600",21,42.34,0.06,118,2 weeks
+smoke odor removal,Informational,"5,400",47,4.58,0.68,199,3 weeks
+temporary fence rental,Commercial,"4,400",18,10.03,0.53,213,2 weeks
+dehumidifier rental,Commercial,"3,600",19,0.00,0.00,174,2 weeks
+fire damage cleanup near me,Transactional,"3,600",30,22.19,0.33,126,3 weeks
+fire restoration services,Commercial,"3,600",20,39.60,0.37,158,2 weeks
+how to get rid of smoke smell in house,Informational,"3,600",31,0.44,1.00,191,2 weeks
+smoke smell removal,Informational,"3,600",50,7.07,0.72,n/a,Last week
+fire and water damage restoration,Commercial,"2,900",36,28.63,0.24,172,2 weeks
+soda blasting,Commercial,"2,900",29,0.64,0.99,194,3 weeks
+smoke damage cleanup,Commercial,"2,400",30,30.26,0.02,132,2 weeks
+fire board up,Informational,"1,900",25,0.00,0.21,174,1 month
+fire damage restoration company,Commercial,"1,900",22,20.95,0.26,152,3 weeks
+smoke damage restoration near me,Transactional,"1,900",28,0.00,0.01,123,1 month
+hydroxyl generator,Informational,"1,600",7,0.00,0.00,189,1 month
+ozone generator rental,Informational,"1,600",7,0.87,0.65,145,1 month
+temporary roof repair,Informational,"1,600",8,8.83,0.88,172,1 month
+emergency board up,Informational,"1,300",14,25.99,0.26,169,1 month
+emergency roof tarping,Commercial,"1,300",15,16.80,0.26,n/a,1 month
+smoke damage cleaning,Commercial,"1,300",31,16.97,0.55,122,Last week
+tarp roof,Informational,"1,300",29,2.63,1.00,191,1 month
+board up services,Commercial,"1,000",13,27.15,0.29,106,3 weeks
+fire damage cleaning,Informational,"1,000",33,33.82,0.47,165,1 month
+roof tarping service,Commercial,"1,000",3,21.71,0.73,119,1 month
+selective demolition,Navigational,"1,000",20,6.15,0.03,n/a,1 month
+smoke damage repair,Commercial,"1,000",20,0.00,0.05,n/a,1 month
+soot removal,Informational,"1,000",18,3.57,1.00,176,1 month
+structural drying,Informational,880,11,22.50,0.10,111,1 month
+odor blocking primer,Informational,720,28,0.41,1.00,n/a,1 month
+fire cleanup services,Commercial,590,32,30.68,0.18,120,2 weeks
+house fire cleanup,Informational,590,28,13.49,0.22,164,1 month
+what to do after a house fire,Informational,590,29,7.23,0.02,131,1 month
+candle soot,Informational,480,3,0.00,0.01,n/a,1 month
+fire damage inspection,Informational,480,16,0.00,0.09,126,1 month
+how to clean soot off walls,Informational,480,20,1.51,0.83,n/a,1 month
+smoke deodorization,Informational,480,12,2.33,1.00,n/a,1 month
+temporary shoring,Informational,480,12,4.16,0.17,n/a,1 month
+carpet water extraction,Commercial,390,33,11.14,1.00,n/a,1 month
+thermal fogging,Informational,320,5,0.00,0.29,172,1 month
+board up windows,Informational,260,15,16.64,0.08,166,3 weeks
+fire mitigation services,Commercial,260,18,6.52,0.67,n/a,1 month
+how to clean soot off brick,Informational,260,17,0.23,0.69,96,3 weeks
+odor removal after fire,Informational,260,12,0.00,0.00,110,1 month
+smoke damage in house,Informational,260,20,12.97,0.34,129,1 month
+fire damage assessment,Informational,210,5,8.84,0.16,126,1 month
+vacant property security,Informational,210,50,9.94,0.23,28,1 month
+emergency fire damage restoration,Commercial,170,26,0.00,0.01,155,1 month
+shoring and bracing,Informational,170,1,1.88,0.69,n/a,1 month
+soot on walls,Informational,170,19,0.00,0.04,198,1 month
+water damage drying,Commercial,170,11,26.05,0.88,n/a,1 month
+candle soot on walls,Informational,140,12,0.00,0.08,n/a,1 month
+fire damage mitigation,Commercial,140,20,0.00,0.50,155,2 weeks
+soot cleaning,Informational,140,27,5.25,0.99,n/a,1 month
+emergency shoring,Informational,110,6,4.03,0.08,n/a,1 month
+shrink wrap roof,Informational,110,3,4.92,0.50,95,1 month
+smoke damage removal,Informational,110,20,27.95,0.49,n/a,1 month
+soot cleanup,Informational,110,15,16.03,0.55,100,1 month
+window board up,Informational,110,34,11.25,0.12,164,1 month
+roof tarp installation,Informational,90,27,14.68,0.78,166,1 month
+smoke damage inspection,Commercial,90,7,0.00,0.21,n/a,1 month
+smoke damage on walls,Informational,90,14,11.03,0.06,182,1 month
+fire debris removal,Commercial,70,18,14.99,0.73,154,1 month
+ozone treatment for smoke smell,Informational,50,13,2.47,0.75,178,1 month
+water damage after fire,Informational,50,4,0.00,0.11,105,1 month
+fire damage demolition,Informational,40,1,0.00,0.29,n/a,1 month
+fire damage estimate,Commercial,40,15,6.51,0.14,102,1 month
+soot damage cleanup,n/a,40,n/a,0.00,0.33,n/a,"For metrics, refresh"
+board up door,Informational,30,10,6.72,0.06,161,1 month
+fire smoke smell removal,Informational,30,21,8.83,1.00,187,1 month
+how to clean soot off ceiling,n/a,30,n/a,0.00,0.74,n/a,"For metrics, refresh"
+soot remediation,Informational,30,16,10.67,0.86,103,1 month
+water damage from fire,n/a,30,n/a,0.00,0.18,n/a,"For metrics, refresh"
+fire and water cleanup,n/a,20,n/a,17.12,0.78,n/a,"For metrics, refresh"
+fire damage debris removal,n/a,20,n/a,0.00,0.36,n/a,"For metrics, refresh"
+how to clean soot off furniture,n/a,20,n/a,0.00,0.39,n/a,"For metrics, refresh"
+how to clean soot off wood,n/a,20,n/a,0.00,0.36,n/a,"For metrics, refresh"
+smoke damage furniture,n/a,20,n/a,0.00,0.27,n/a,"For metrics, refresh"
+soda blasting fire damage,n/a,20,n/a,0.00,0.33,n/a,"For metrics, refresh"
+soot removal near me,n/a,20,n/a,0.00,0.00,n/a,"For metrics, refresh"
+24 hour fire damage restoration,n/a,10,n/a,0.00,0.00,n/a,"For metrics, refresh"
+after fire cleaning,n/a,10,n/a,18.65,0.63,n/a,"For metrics, refresh"
+fireplace soot removal,n/a,10,n/a,1.80,0.96,n/a,"For metrics, refresh"
+dry cleaning sponge soot,n/a,0,n/a,2.12,0.96,n/a,"For metrics, refresh"
+when can i go back in my house after a fire,,,,,,,"For metrics, refresh"
+temporary fencing for fire damaged property,,,,,,,"For metrics, refresh"
+burned house cleanup,,,,,,,"For metrics, refresh"
+burned house demolition,,,,,,,"For metrics, refresh"
+types of smoke damage,,,,,,,"For metrics, refresh"
+smoke damage from neighbor fire,,,,,,,"For metrics, refresh"
+apartment smoke damage,,,,,,,"For metrics, refresh"
+mold remediation,n/a,"201,000",71,13.89,0.54,9.6M,2 weeks
+air duct cleaning,n/a,"165,000",65,12.40,0.50,50,2 weeks
+asbestos testing,n/a,"14,800",48,3.57,0.76,121,2 weeks
+fire damage repair,Commercial,"8,100",17,21.17,0.05,80,3 weeks
+asbestos abatement,Commercial,"6,600",47,6.42,0.31,145,2 weeks
+indoor air quality testing,Commercial,"5,400",11,2.73,0.66,141,4 weeks
+commercial fire damage restoration,Commercial,"3,600",18,0.00,0.02,126,2 weeks
+ultrasonic cleaning,Informational,"2,900",35,0.75,1.00,201,4 weeks
+how to get smoke smell out of clothes,Informational,"2,400",25,0.26,0.26,633,3 weeks
+lead abatement,Commercial,"2,400",26,3.99,0.11,133,2 weeks
+chimney fire,Informational,"1,300",14,0.00,0.07,189,1 month
+charred wood,Informational,720,20,2.54,0.22,186,1 month
+commercial fire restoration,Commercial,720,17,0.00,0.09,133,1 month
+document restoration,Informational,720,25,3.05,0.09,n/a,1 month
+dryer fire,Informational,720,33,10.45,0.02,165,1 month
+fire damage reconstruction,Informational,720,18,24.54,0.10,146,1 month
+lead paint testing,Commercial,720,39,1.26,0.31,n/a,1 month
+contents restoration,Informational,590,14,9.88,0.27,350.0M,1 month
+fire restoration contractors,Commercial,590,18,0.00,0.10,164,1 month
+how to get smoke smell out of furniture,Informational,590,10,0.23,0.97,n/a,1 month
+creosote removal,Informational,480,14,0.76,1.00,1.3M,1 month
+garage fire,Commercial,390,19,0.00,0.33,186,1 month
+wildfire restoration,Commercial,320,39,6.10,0.16,122,1 month
+pack out services,Informational,260,5,9.19,0.08,138,1 month
+contents cleaning,Informational,210,4,11.07,0.14,128,1 month
+ebike battery fire,Informational,210,17,0.06,0.11,n/a,1 month
+fire damage contractors,Commercial,210,18,0.00,0.38,156,2 weeks
+mobile home fire,Informational,210,19,0.00,0.33,178,1 month
+electrical fire repair,Informational,170,17,0.00,0.43,131,1 month
+electrical fire damage,Informational,140,13,0.00,0.33,n/a,1 month
+kitchen fire damage,Informational,140,1,39.11,0.11,145,1 month
+puffback,Informational,140,10,0.00,0.01,107,1 month
+kitchen fire cleanup,Commercial,110,12,0.00,0.09,8.2K,1 month
+water heater fire,Informational,110,9,0.00,0.02,163,1 month
+dryer vent fire,Informational,90,24,6.90,0.12,n/a,1 month
+electrical fire damage restoration,Informational,70,5,0.00,0.00,143,1 month
+oil burner puff back,Informational,70,5,0.00,0.01,192,Last week
+wildfire damage repair,Transactional,70,15,0.00,0.00,175,1 month
+wildfire smoke damage restoration,Informational,70,37,0.00,0.00,n/a,1 month
+contents storage,Informational,50,23,8.71,0.45,224,1 month
+fire sprinkler water damage,Informational,50,4,0.00,0.10,148,1 month
+how to clean fire extinguisher powder,Informational,50,4,0.00,0.33,116,1 month
+soot testing,Informational,50,0,0.00,0.06,n/a,1 month
+electrical panel fire,Informational,40,18,0.00,0.07,183,1 month
+house electrical fire,Informational,40,33,5.79,0.12,n/a,1 month
+primer for smoke damage,Informational,40,11,0.58,1.00,190,2 weeks
+wildfire home hardening,Informational,40,40,3.90,0.34,130,1 month
+ash removal,n/a,30,n/a,0.00,0.06,n/a,"For metrics, refresh"
+chimney fire damage,n/a,30,n/a,0.00,0.06,n/a,"For metrics, refresh"
+commercial fire cleanup,n/a,30,n/a,0.00,0.00,n/a,"For metrics, refresh"
+contents pack out,n/a,30,n/a,9.94,0.10,n/a,"For metrics, refresh"
+fire damage pack out,n/a,30,n/a,0.00,0.00,n/a,"For metrics, refresh"
+hvac cleaning after fire,n/a,30,n/a,0.00,0.57,n/a,"For metrics, refresh"
+smoke damaged electronics,n/a,30,n/a,0.00,0.02,n/a,"For metrics, refresh"
+structural fire damage,n/a,30,n/a,0.00,0.00,n/a,"For metrics, refresh"
+wildfire smoke damage,n/a,30,n/a,0.00,0.06,n/a,"For metrics, refresh"
+wildfire smoke smell in house,n/a,30,n/a,0.00,0.33,n/a,"For metrics, refresh"
+air quality testing after fire,n/a,20,n/a,0.00,0.33,n/a,"For metrics, refresh"
+ash cleanup,n/a,20,n/a,0.00,0.00,n/a,"For metrics, refresh"
+fire damaged kitchen,n/a,20,n/a,0.00,0.04,n/a,"For metrics, refresh"
+fire extinguisher residue cleanup,n/a,20,n/a,0.00,0.01,n/a,"For metrics, refresh"
+kilz smoke odor,n/a,20,n/a,0.55,1.00,n/a,"For metrics, refresh"
+lightning strike house fire,n/a,20,n/a,0.00,0.33,n/a,"For metrics, refresh"
+lithium battery fire cleanup,n/a,20,n/a,4.79,0.35,n/a,"For metrics, refresh"
+painting over smoke damage,n/a,20,n/a,0.00,0.29,n/a,"For metrics, refresh"
+rebuilding after house fire,n/a,20,n/a,0.00,0.33,n/a,"For metrics, refresh"
+sprinkler water damage,n/a,20,n/a,0.00,0.33,n/a,"For metrics, refresh"
+fire damage contents cleaning,n/a,10,n/a,0.00,0.00,n/a,"For metrics, refresh"
+asbestos fire damage,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+business fire cleanup,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+duct cleaning after fire,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+fire damaged joists,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+fire damaged photo restoration,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+fire damaged roof,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+garage fire damage,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+grease fire cleanup,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+hvac smoke damage,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+puff back cleanup,n/a,0,n/a,15.19,0.35,n/a,"For metrics, refresh"
+smoke damaged clothes cleaning,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+wildfire ash cleanup,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+wildfire smoke cleanup,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+smoke damage duct cleaning,,,,,,,"For metrics, refresh"
+furnace smoke damage,,,,,,,"For metrics, refresh"
+fire damaged electronics,,,,,,,"For metrics, refresh"
+fire damaged documents,,,,,,,"For metrics, refresh"
+storage after house fire,,,,,,,"For metrics, refresh"
+roof replacement after fire,,,,,,,"For metrics, refresh"
+drywall repair after fire,,,,,,,"For metrics, refresh"
+fire damaged hardwood floors,,,,,,,"For metrics, refresh"
+painting after fire,,,,,,,"For metrics, refresh"
+rewiring after fire,,,,,,,"For metrics, refresh"
+melted pipes fire,,,,,,,"For metrics, refresh"
+asbestos testing after fire,,,,,,,"For metrics, refresh"
+mold after fire,,,,,,,"For metrics, refresh"
+mobile home fire damage,,,,,,,"For metrics, refresh"
+lightning damage repair,,,,,,,"For metrics, refresh"
+arson fire damage,,,,,,,"For metrics, refresh"
+arson cleanup,,,,,,,"For metrics, refresh"
+dry chemical fire extinguisher cleanup,,,,,,,"For metrics, refresh"
+ansul system discharge cleanup,,,,,,,"For metrics, refresh"
+dryer vent cleaning,Commercial,"90,500",44,9.19,0.91,27.2M,2 weeks
+chimney sweep,Commercial,"22,200",41,7.27,0.36,6.6M,2 weeks
+fire restoration company,Commercial,"14,800",28,27.12,0.37,130,2 weeks
+generator rental,Commercial,"12,100",29,1.65,0.70,198,2 weeks
+portable storage containers,Commercial,"9,900",32,7.56,0.47,192,4 weeks
+warehouse fire,Informational,"9,900",29,4.39,0.33,84,2 weeks
+fire restoration near me,n/a,"5,400",41,27.33,0.21,100,3 weeks
+fire prevention,n/a,"4,400",64,2.22,0.30,130,3 weeks
+how to get smoke smell out of car,Informational,"4,400",27,0.36,1.00,124,3 weeks
+smoke detector installation,Commercial,"4,400",39,7.86,0.32,122,3 weeks
+fire damage restoration services,Commercial,"3,600",27,23.54,0.33,62,3 weeks
+fire damage repair near me,Transactional,"2,400",32,31.78,0.01,137,2 weeks
+odor removal services,Commercial,"1,600",14,8.75,0.31,226,1 month
+sell fire damaged house,Informational,"1,300",35,28.52,0.26,n/a,1 month
+temporary power,Informational,"1,300",20,5.74,0.48,174,1 month
+fire damage restoration process,Informational,880,29,0.00,0.06,109,1 month
+fire damage insurance claim,Informational,590,9,11.03,0.06,153,1 month
+fire damage restoration contractors,Commercial,480,30,0.00,0.05,169,1 month
+smoke damage insurance claim,Informational,480,18,10.50,0.13,n/a,1 month
+smoke damage cleanup near me,Transactional,390,30,0.00,0.04,n/a,1 month
+fire damage restoration cost,Informational,320,9,25.51,0.06,147.0K,1 month
+fire insurance claim,Informational,260,23,19.46,0.05,n/a,1 month
+fire damaged house,Informational,210,7,14.31,0.17,144,1 month
+fire insurance adjuster,Commercial,210,5,11.72,0.49,137,1 month
+house fire restoration,Informational,170,36,16.75,0.11,160,1 month
+puff back,Informational,170,9,0.00,0.01,n/a,1 month
+smoke odor removal near me,Transactional,170,15,3.94,0.25,211,1 month
+pack out company,Commercial,140,4,13.14,0.50,89,1 month
+electrical fire cleanup,Informational,110,6,0.00,0.00,115,1 month
+house fire damage,Informational,90,13,0.00,0.33,148,1 month
+landlord responsibility after fire,Informational,90,11,4.48,0.08,145,1 month
+fire insurance claim process,Informational,70,20,0.00,0.29,126,1 month
+furnace puff back,Informational,70,4,0.00,0.02,217,1 month
+fire damage roof repair,Commercial,50,4,15.85,0.80,n/a,1 month
+temporary housing after house fire,Informational,50,35,0.00,0.33,132,1 month
+fire damage cleanup cost,Informational,40,19,0.00,0.39,12.6M,1 month
+apartment fire cleanup,n/a,30,n/a,0.00,0.00,n/a,"For metrics, refresh"
+buying a fire damaged house,Informational,30,4,12.57,0.10,126,1 month
+smoke damage from wildfire,Informational,30,14,24.10,0.08,118,4 weeks
+apartment fire damage,n/a,20,n/a,0.00,0.01,n/a,"For metrics, refresh"
+car fire damage,n/a,20,n/a,0.00,0.33,n/a,"For metrics, refresh"
+fire cause and origin investigation,n/a,20,n/a,0.00,0.06,n/a,"For metrics, refresh"
+fire damaged trees,n/a,20,n/a,0.00,0.33,n/a,"For metrics, refresh"
+fire insurance claim denied,n/a,20,n/a,0.00,0.33,n/a,"For metrics, refresh"
+kitchen fire restoration,n/a,20,n/a,0.00,0.00,n/a,"For metrics, refresh"
+public adjuster fire damage,n/a,20,n/a,0.00,0.00,n/a,"For metrics, refresh"
+smoke damage cleanup cost,n/a,20,n/a,0.00,0.57,n/a,"For metrics, refresh"
+smoke damage in car,n/a,20,n/a,0.00,0.33,n/a,"For metrics, refresh"
+apartment fire restoration,n/a,10,n/a,0.00,0.00,n/a,"For metrics, refresh"
+fire damaged home repair,n/a,10,n/a,0.00,0.00,n/a,"For metrics, refresh"
+fire extinguisher cleanup,n/a,10,n/a,3.61,0.06,n/a,"For metrics, refresh"
+home inventory for insurance claim,n/a,10,n/a,0.00,0.00,n/a,"For metrics, refresh"
+fire damage drywall,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+fire extinguisher powder cleanup,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+office fire damage,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+school fire damage,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+smoke damage carpet,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+wildfire smoke cleaning,n/a,0,n/a,0.00,0.00,n/a,"For metrics, refresh"
+restaurant fire damage,,,,,,,"For metrics, refresh"
+restaurant fire cleanup,,,,,,,"For metrics, refresh"
+industrial fire damage restoration,,,,,,,"For metrics, refresh"
+condo fire damage,,,,,,,"For metrics, refresh"
+renters fire damage,,,,,,,"For metrics, refresh"
+contents inventory list for insurance,,,,,,,"For metrics, refresh"
+fire damaged house inspection,,,,,,,"For metrics, refresh"
+burned fence replacement,,,,,,,"For metrics, refresh"
+smoke damage air ducts,,,,,,,"For metrics, refresh"
+fire damaged carpet,,,,,,,"For metrics, refresh"
