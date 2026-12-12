@@ -71,4 +71,10 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 65 | 2026-12-11 | R1 | Service-page plan: 23 hubs scored; 10 dedicated sub-pages, 43 guides, adjacent trades flagged | Done | `research/15-service-page-plan.xlsx` |
 | 66 | 2026-12-11 | R1 | Gap review: 0 sub-service pages; city pages show 6 sample ZIPs and 8–9 neighborhoods; no county pages | Done | STATUS.md "Coming" table |
 | 67 | 2026-12-11 | R1 | STATUS.md and register updated; committed and pushed | Done | Branch `main` |
-| 68 | — | 7 | Build 7 choice: service hubs and sub-pages, or full ZIP lists, neighborhoods and Wave 2 cities | Planned | Owner decision |
+| 68 | 2026-12-11 | A1 | Semrush SERP top 10 for 22 target keywords (browser); SWA run on home (8.2/10, target 1,762 words) | Done | `research/18-semrush-serp-top10-2026-12-11.json` |
+| 69 | 2026-12-11 | A1 | Competitor word counts: 31 ranking pages, main content only | Done | `research/17-competitor-word-counts.csv` |
+| 70 | 2026-12-11 | A1 | Content by SERP: home, soot removal, smoke odor (+ smoke smell), board-up, commercial, contents title/H1, 2 guides | Done | `src/pages/` |
+| 71 | 2026-12-11 | A1 | Bug: duplicated inline SVG figure text on home and About moved to /img/illus/ picture files | Done | Home mobile Lighthouse 96 → 100 |
+| 72 | 2026-12-11 | A1 | Checks: on-page SEO crawl, live headers/404/redirects, Lighthouse, 133 pages x 4 widths, audit PASS, FK ≤ 9 | Done | `docs/SITE-AUDIT-2026-12-11.md` |
+| 73 | 2026-12-11 | A1 | STATUS.md and register updated; committed and pushed | Done | Branch `main` |
+| 74 | — | 7 | Build 7 choice: service hubs and sub-pages, or full ZIP lists, neighborhoods and Wave 2 cities | Planned | Owner decision |

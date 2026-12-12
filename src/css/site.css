@@ -94,7 +94,8 @@ th{background:var(--surface-soft);color:var(--brand-dark)}
 .checklist li{position:relative;padding-left:30px}
 .checklist li::before{content:"";position:absolute;left:4px;top:.5em;width:12px;height:7px;border-left:3px solid var(--clean);border-bottom:3px solid var(--clean);transform:rotate(-45deg)}
 .illus{margin:22px 0;background:var(--surface-soft);border:1px solid var(--line);border-radius:var(--radius-md);padding:16px}
-.illus svg{width:100%;height:auto;display:block}
+.illus svg,.illus img{width:100%;height:auto;display:block}
+.illus picture{display:block}
 .illus .illus-v{display:none;max-width:420px;margin:0 auto}
 .lede-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .card h3 a{color:var(--brand-dark);text-decoration:none}

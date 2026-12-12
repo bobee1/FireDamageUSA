@@ -1,6 +1,6 @@
 # SootMend — Build Status
 
-Nationwide fire, smoke and soot damage restoration site. Brand **SootMend**, domain **sootmend.us** (no DNS records on 2026-11-19, so very likely unregistered; not yet purchased).
+Nationwide fire, smoke and soot damage restoration site. Brand **SootMend**, domain **sootmend.us** (live on Cloudflare as of 2026-12-11).
 Plan: "Nationwide Fire Damage Local Services Site — Build Plan" (Claude doc). Rules: "Local Service Site SEO Criteria & AI Prompt" and "Blog Post Criteria & SEO Writing Prompt".
 Full step log: [docs/RECORD-REGISTER.md](docs/RECORD-REGISTER.md).
 
@@ -25,7 +25,14 @@ Last updated: 2026-12-11
 - Home page now links nine major cities, Nashville included; nearby-city links now connect both batches.
 - **Checks:** audit PASS 0 issues (134 pages); reading grade ≤ 9 and no repeated paragraphs; site audit clean (every city has 6+ inbound links); no overflow or console errors at 360/768/1280.
 
-## Current — Research session R1 (2026-12-11, no page changes)
+## Current — Audit A1 (2026-12-11): review of all live pages
+- Site is **live at https://sootmend.us** (Cloudflare). HTTPS, HSTS, security headers, real 404s, indexable, sitemap with 133 URLs.
+- **Word count by SERP:** competitor pages were measured for 22 keywords (`research/17`, `research/18`), and the Semrush Writing Assistant was run on the home page (target 1,762 words). Content was added where rivals cover more: home (water, mold and belongings), soot removal (5-step DIY method), smoke odor removal (now also "smoke smell removal", plus a sprays and home remedies section), commercial (site containment), board-up, and the smoke damage and soot guides. The contents page title and H1 now include "Restoration".
+- **Bug fixed:** illustration text was duplicated in inline SVGs. Figures are now picture files. Home mobile Lighthouse 96 → 100, TBT 230 → 30 ms.
+- **Checks:** audit PASS, FK ≤ 9, site audit clean, Lighthouse 99–100 on every page type, 133 pages × 4 widths with no overflow or errors. Full report: `docs/SITE-AUDIT-2026-12-11.md`.
+- **Open:** the placeholder phone 1-800-555-0199 is live, there is no analytics yet, and Search Console is not set up.
+
+## Previous — Research session R1 (2026-12-11, no page changes)
 - **Service list:** 23 fire damage service groups with micro- and nano-services (`research/14-service-taxonomy.md`).
 - **Places with 5,000+ people:** 8,527 US places compared across the 2020 Census, ACS 2020–24 and PEP Vintage 2025 (`research/13-us-places-5000-plus.xlsx`).
 - **Semrush service volumes:** 269 keywords, US database (`research/16-...csv`). Live pages already target most demand; strongest unbuilt sub-pages: smoke smell removal (3,600), smoke damage cleanup (2,400), emergency board up (1,300), structural drying (880), fire damage reconstruction (720). Adjacent trades (mold, duct cleaning, dryer vent, chimney) are mostly non-fire demand.

@@ -1,0 +1,31 @@
+<svg width="760" height="210" viewBox="0 0 760 210" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<title id="flow-title">Five steps from your call to a restored home</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5c524e"/></marker></defs>
+<g fill="none" stroke="#5c524e" stroke-width="1.6">
+<path d="M146 70H166" marker-end="url(#ar)"/><path d="M296 70H316" marker-end="url(#ar)"/><path d="M446 70H466" marker-end="url(#ar)"/><path d="M596 70H616" marker-end="url(#ar)"/>
+</g>
+<g font-size="13">
+<rect x="14" y="30" width="132" height="80" rx="10" fill="#c42b20"/>
+<text x="80" y="62" text-anchor="middle" fill="#fff" font-weight="700">1. You call</text>
+<text x="80" y="82" text-anchor="middle" fill="#fff">Address, ZIP and</text>
+<text x="80" y="98" text-anchor="middle" fill="#fff">what burned</text>
+<rect x="166" y="30" width="130" height="80" rx="10" fill="#fff" stroke="#211c1b" stroke-width="1.4"/>
+<text x="231" y="62" text-anchor="middle" fill="#211c1b" font-weight="700">2. Assessment</text>
+<text x="231" y="82" text-anchor="middle" fill="#211c1b">Safety check,</text>
+<text x="231" y="98" text-anchor="middle" fill="#211c1b">photos, scope</text>
+<rect x="316" y="30" width="130" height="80" rx="10" fill="#fff" stroke="#211c1b" stroke-width="1.4"/>
+<text x="381" y="62" text-anchor="middle" fill="#211c1b" font-weight="700">3. Secure</text>
+<text x="381" y="82" text-anchor="middle" fill="#211c1b">Board-up, tarp,</text>
+<text x="381" y="98" text-anchor="middle" fill="#211c1b">water out</text>
+<rect x="466" y="30" width="130" height="80" rx="10" fill="#fff" stroke="#211c1b" stroke-width="1.4"/>
+<text x="531" y="62" text-anchor="middle" fill="#211c1b" font-weight="700">4. Clean</text>
+<text x="531" y="82" text-anchor="middle" fill="#211c1b">Soot, smoke,</text>
+<text x="531" y="98" text-anchor="middle" fill="#211c1b">odor, contents</text>
+<rect x="616" y="30" width="130" height="80" rx="10" fill="#2f6b5a"/>
+<text x="681" y="62" text-anchor="middle" fill="#fff" font-weight="700">5. Rebuild</text>
+<text x="681" y="82" text-anchor="middle" fill="#fff">Drywall, paint,</text>
+<text x="681" y="98" text-anchor="middle" fill="#fff">floors, final walk</text>
+</g>
+<text x="14" y="150" font-size="12.5" fill="#5c524e">Your insurance adjuster usually inspects between steps 2 and 4. Keep every photo and receipt.</text>
+<text x="14" y="172" font-size="12.5" fill="#5c524e">Smaller jobs, such as smoke from a kitchen fire or a furnace puff-back, may skip step 3.</text>
+</svg>

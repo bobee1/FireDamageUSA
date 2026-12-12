@@ -118,7 +118,7 @@ def main():
             if not (img.get("width") and img.get("height")):
                 problems.append((rel, f"img missing width/height {img.get('src')}"))
             src = img.get("src", "")
-            if not (src.endswith(".webp") or src.startswith("/img/brand/") and src.endswith(".svg")):
+            if not (src.endswith(".webp") or (src.startswith("/img/brand/") or src.startswith("/img/illus/")) and src.endswith(".svg")):
                 problems.append((rel, f"img not WebP (or brand SVG) {src}"))
             imgf = PUB / src.lstrip("/")
             if not imgf.is_file():
@@ -163,7 +163,7 @@ def main():
         hashes = []
         for src, where in photo_use.items():
             f = ROOT / "public" / src.lstrip("/")
-            if f.exists():
+            if f.exists() and f.suffix != ".svg":
                 hashes.append((src, sorted(where)[0], imagehash.phash(Image.open(f).convert("RGB"))))
         for i in range(len(hashes)):
             for j in range(i + 1, len(hashes)):

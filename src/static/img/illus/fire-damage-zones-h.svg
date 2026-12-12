@@ -1,0 +1,22 @@
+<svg width="760" height="230" viewBox="0 0 760 230" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<title id="zones-title">Three kinds of fire damage and how far each one reaches</title>
+<rect x="14" y="20" width="236" height="150" rx="10" fill="#c42b20"/>
+<text x="32" y="56" fill="#fff" font-size="17" font-weight="700">Heat and flames</text>
+<text x="32" y="84" fill="#fff" font-size="13.5">The room of origin</text>
+<text x="32" y="106" fill="#fff" font-size="13.5">Charred framing, melted wiring,</text>
+<text x="32" y="126" fill="#fff" font-size="13.5">burned drywall and roofing</text>
+<text x="32" y="154" fill="#fff" font-size="13.5" font-weight="700">Needs: tear-out, repair</text>
+<rect x="262" y="20" width="236" height="150" rx="10" fill="#211c1b"/>
+<text x="280" y="56" fill="#fff" font-size="17" font-weight="700">Smoke and soot</text>
+<text x="280" y="84" fill="#e3d9d4" font-size="13.5">The whole building</text>
+<text x="280" y="106" fill="#e3d9d4" font-size="13.5">Residue on walls, ceilings, ducts,</text>
+<text x="280" y="126" fill="#e3d9d4" font-size="13.5">clothing; odor in porous materials</text>
+<text x="280" y="154" fill="#fff" font-size="13.5" font-weight="700">Needs: cleaning, deodorizing</text>
+<rect x="510" y="20" width="236" height="150" rx="10" fill="#fff" stroke="#211c1b" stroke-width="1.4"/>
+<text x="528" y="56" fill="#211c1b" font-size="17" font-weight="700">Firefighting water</text>
+<text x="528" y="84" fill="#5c524e" font-size="13.5">Floors below and around</text>
+<text x="528" y="106" fill="#5c524e" font-size="13.5">Soaked carpet, insulation and</text>
+<text x="528" y="126" fill="#5c524e" font-size="13.5">drywall; mold risk in 24 to 48 h</text>
+<text x="528" y="154" fill="#211c1b" font-size="13.5" font-weight="700">Needs: extraction, drying</text>
+<text x="14" y="204" fill="#5c524e" font-size="13">A good restoration scope covers all three. Smoke and water damage often cost more than the flames.</text>
+</svg>
