@@ -87,3 +87,4 @@ A dated log of every step. Newest entries at the bottom. Status: Done / In progr
 | 81 | 2026-12-12 | 7A-1 | Checks: audit PASS, FK 6.2–7.6, site audit clean, 139 pages x 4 widths, Lighthouse 100 | Done | 140 pages |
 | 82 | 2026-12-12 | 7A-1 | STATUS.md and register updated; committed and pushed | Done | Branch `main` |
 | 83 | — | 7A-2 | Next 6 pages: roof tarping service, structural drying, fire damage reconstruction, house fire cleanup, pack-out services, + 1 | Planned | Next build |
+| 84 | 2026-12-14 | Google Analytics 4 (G-0VPH9EL4SF) added to all pages via /js/ga.js; loads only on sootmend.us; events: phone_call_click, generate_lead; CSP updated for Google tag hosts | Analytics |

@@ -365,6 +365,7 @@ def page_html(meta, pages_by_path, css):
 <link rel="manifest" href="/site.webmanifest">
 <style>{css}</style>
 <script type="application/ld+json">{tokens(schema_graph(meta, crumb_schema))}</script>
+<script src="/js/ga.js" async></script>
 <script src="/js/site.js" defer></script>
 </head>
 <body class="{meta.get('body_class', '')}">

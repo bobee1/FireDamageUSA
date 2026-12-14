@@ -25,6 +25,10 @@ Last updated: 2026-12-11
 - Home page now links nine major cities, Nashville included; nearby-city links now connect both batches.
 - **Checks:** audit PASS 0 issues (134 pages); reading grade ≤ 9 and no repeated paragraphs; site audit clean (every city has 6+ inbound links); no overflow or console errors at 360/768/1280.
 
+## Analytics
+- Google Analytics 4: G-0VPH9EL4SF, on all pages (live domain only). Events: phone_call_click, generate_lead.
+- Google Search Console and Bing Webmaster Tools: site and sitemap submitted (owner, 2026-12-14).
+
 ## Current — Build 7A-1 (2026-12-12): 6 new service pages
 - **Pages:** Emergency Fire Damage Response, Water Removal After a Fire (target "fire and water damage restoration", 2.9K/mo), Insurance Claim Support ("fire damage insurance claim"), Kitchen/Electrical/Puff-Back Fire Restoration, Fire Damage Inspection and Assessment, and the first sub-service page, Emergency Board-Up (`/services/board-up-and-roof-tarping/emergency-board-up/`, 1.3K/mo).
 - **Length set by competitors** (main-content words, ours vs ranking pages): emergency 1,852 vs 625–1,408; water 1,913 vs 1,888; insurance 1,900 vs 1,868; kitchen/electrical 1,796 vs 1,292; inspection 3,176 vs 3,164; emergency board-up 1,685 vs 206–1,651.
