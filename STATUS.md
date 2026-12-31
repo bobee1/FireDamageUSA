@@ -32,7 +32,8 @@ Last updated: 2026-12-11
 ## Current — Build 7A-2 (one page at a time, started 2026-12-31)
 - **Page 1/6 done:** Structural drying (`/services/water-removal-after-a-fire/structural-drying/`), target "structural drying" (880/mo). ~3,000 words vs 2,218 for the top measured competitor. Site total: 141 pages.
 - **Page 2/6 done:** House fire cleanup (`/services/fire-damage-cleanup/house-fire-cleanup/`), target "house fire cleanup" (590/mo), room-by-room guide. ~2,700 words vs ~1,860. Site total: 142 pages.
-- **Next:** page 3/6, fire damage reconstruction (720/mo). Then pack-out, smoke deodorization, smoke damage cleanup.
+- **Page 3/6 done:** Fire damage reconstruction (`/services/fire-damage-repair/fire-damage-reconstruction/`), target "fire damage reconstruction" (720/mo). ~2,300 words vs 851. Parent repair page retitled to avoid overlap. Site total: 143 pages.
+- **Next:** page 4/6, pack-out services (260/mo). Then smoke deodorization, smoke damage cleanup.
 - Semrush paused by owner; competitors found via Google results and measured in the browser.
 
 ## Previous — Build 7A-1 (2026-12-12): 6 new service pages

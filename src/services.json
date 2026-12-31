@@ -84,5 +84,12 @@
   "card": "A room-by-room cleanup plan: safety gear, soot and ash, kitchen, bedrooms, floors and what to throw out.",
   "parent": "fire-damage-cleanup",
   "path": "/services/fire-damage-cleanup/house-fire-cleanup/"
+ },
+ {
+  "slug": "fire-damage-reconstruction",
+  "name": "Fire damage reconstruction",
+  "card": "Engineer review, demolition, permits, framing, roofing and code upgrades when a fire burns into the structure.",
+  "parent": "fire-damage-repair",
+  "path": "/services/fire-damage-repair/fire-damage-reconstruction/"
  }
 ]
