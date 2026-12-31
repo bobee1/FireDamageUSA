@@ -77,5 +77,12 @@
   "card": "Dehumidifiers, air movers and wall-cavity drying, with daily readings until framing and floors are dry.",
   "parent": "water-removal-after-a-fire",
   "path": "/services/water-removal-after-a-fire/structural-drying/"
+ },
+ {
+  "slug": "house-fire-cleanup",
+  "name": "House fire cleanup",
+  "card": "A room-by-room cleanup plan: safety gear, soot and ash, kitchen, bedrooms, floors and what to throw out.",
+  "parent": "fire-damage-cleanup",
+  "path": "/services/fire-damage-cleanup/house-fire-cleanup/"
  }
 ]
