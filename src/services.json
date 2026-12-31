@@ -105,5 +105,12 @@
   "card": "Source removal, fogging, oxidizers, media blasting and sealing, checked so the odor does not come back.",
   "parent": "smoke-odor-removal",
   "path": "/services/smoke-odor-removal/smoke-deodorization/"
+ },
+ {
+  "slug": "smoke-damage-cleanup",
+  "name": "Smoke damage cleanup",
+  "card": "A wipe test, then cleanup matched to light, moderate or heavy smoke damage, room by room.",
+  "parent": "smoke-damage-restoration",
+  "path": "/services/smoke-damage-restoration/smoke-damage-cleanup/"
  }
 ]

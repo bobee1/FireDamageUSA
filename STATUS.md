@@ -29,13 +29,14 @@ Last updated: 2026-12-11
 - Google Analytics 4: G-0VPH9EL4SF, on all pages (live domain only). Events: phone_call_click, generate_lead.
 - Google Search Console and Bing Webmaster Tools: site and sitemap submitted (owner, 2026-12-14).
 
-## Current — Build 7A-2 (one page at a time, started 2026-12-31)
+## Current — Build 7A-2 (complete, 2026-12-31)
 - **Page 1/6 done:** Structural drying (`/services/water-removal-after-a-fire/structural-drying/`), target "structural drying" (880/mo). ~3,000 words vs 2,218 for the top measured competitor. Site total: 141 pages.
 - **Page 2/6 done:** House fire cleanup (`/services/fire-damage-cleanup/house-fire-cleanup/`), target "house fire cleanup" (590/mo), room-by-room guide. ~2,700 words vs ~1,860. Site total: 142 pages.
 - **Page 3/6 done:** Fire damage reconstruction (`/services/fire-damage-repair/fire-damage-reconstruction/`), target "fire damage reconstruction" (720/mo). ~2,300 words vs 851. Parent repair page retitled to avoid overlap. Site total: 143 pages.
 - **Page 4/6 done:** Pack-out services (`/services/contents-cleaning/pack-out-services/`), target "pack out services" (260/mo). ~2,200 words vs 754. Parent contents page retitled to avoid overlap. Site total: 144 pages.
 - **Page 5/6 done:** Smoke deodorization (`/services/smoke-odor-removal/smoke-deodorization/`), target "smoke deodorization" (480/mo), process and methods. ~2,300 words vs 1,581. Site total: 145 pages.
-- **Next:** page 6/6, smoke damage cleanup (2,400/mo) — check Google results vs "smoke damage restoration" first; fallback commercial fire restoration (720/mo).
+- **Page 6/6 done:** Smoke damage cleanup (`/services/smoke-damage-restoration/smoke-damage-cleanup/`), target "smoke damage cleanup" (2,400/mo), organized by light/moderate/heavy. ~2,270 words vs 1,239. Parent retitled. Site total: 146 pages.
+- **Build 7A-2 complete (6/6).** Next: Build 7B (locations) or the remaining service plan pages, per owner.
 - Semrush paused by owner; competitors found via Google results and measured in the browser.
 
 ## Previous — Build 7A-1 (2026-12-12): 6 new service pages
@@ -62,7 +63,6 @@ Last updated: 2026-12-11
 ## Coming
 | Build | Scope | Needs from owner |
 | --- | --- | --- |
-| 7A-2 | Next 6 service sub-pages: roof tarping service, structural drying, fire damage reconstruction, house fire cleanup, pack-out services, + 1 | — |
 | 7 (option B) | Locations: full ZIP lists and more neighborhoods on city pages, city lists on state pages, Wave 2 cities from the places workbook. | Choose A or B |
 | 8+ | Cities 51–62, then suburbs scored from a second Semrush pull, 25 at a time, once 70%+ of Wave 1 is indexed. | Search Console access |
 | Launch | Buy sootmend.us, Cloudflare Pages project, real toll-free number, email, Resend keys, Search Console + analytics. | Domain, number, email, Resend key |
