@@ -70,5 +70,12 @@
   "card": "Plywood over broken windows and doors the same day, so the house is locked and dry.",
   "parent": "board-up-and-roof-tarping",
   "path": "/services/board-up-and-roof-tarping/emergency-board-up/"
+ },
+ {
+  "slug": "structural-drying",
+  "name": "Structural drying",
+  "card": "Dehumidifiers, air movers and wall-cavity drying, with daily readings until framing and floors are dry.",
+  "parent": "water-removal-after-a-fire",
+  "path": "/services/water-removal-after-a-fire/structural-drying/"
  }
 ]

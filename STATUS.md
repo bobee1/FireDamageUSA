@@ -29,7 +29,12 @@ Last updated: 2026-12-11
 - Google Analytics 4: G-0VPH9EL4SF, on all pages (live domain only). Events: phone_call_click, generate_lead.
 - Google Search Console and Bing Webmaster Tools: site and sitemap submitted (owner, 2026-12-14).
 
-## Current — Build 7A-1 (2026-12-12): 6 new service pages
+## Current — Build 7A-2 (one page at a time, started 2026-12-31)
+- **Page 1/6 done:** Structural drying (`/services/water-removal-after-a-fire/structural-drying/`), target "structural drying" (880/mo). ~3,000 words vs 2,218 for the top measured competitor. Site total: 141 pages.
+- **Next:** page 2/6, house fire cleanup (590/mo). Then reconstruction, pack-out, smoke deodorization, smoke damage cleanup.
+- Semrush paused by owner; competitors found via Google results and measured in the browser.
+
+## Previous — Build 7A-1 (2026-12-12): 6 new service pages
 - **Pages:** Emergency Fire Damage Response, Water Removal After a Fire (target "fire and water damage restoration", 2.9K/mo), Insurance Claim Support ("fire damage insurance claim"), Kitchen/Electrical/Puff-Back Fire Restoration, Fire Damage Inspection and Assessment, and the first sub-service page, Emergency Board-Up (`/services/board-up-and-roof-tarping/emergency-board-up/`, 1.3K/mo).
 - **Length set by competitors** (main-content words, ours vs ranking pages): emergency 1,852 vs 625–1,408; water 1,913 vs 1,888; insurance 1,900 vs 1,868; kitchen/electrical 1,796 vs 1,292; inspection 3,176 vs 3,164; emergency board-up 1,685 vs 206–1,651.
 - **Images:** 6 new Pexels photos as WebP. **Links:** home, 5 service pages and 6 guides now point to the new pages. Services hub, footer and sidebar list all 13 services.
