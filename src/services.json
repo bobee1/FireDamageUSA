@@ -91,5 +91,12 @@
   "card": "Engineer review, demolition, permits, framing, roofing and code upgrades when a fire burns into the structure.",
   "parent": "fire-damage-repair",
   "path": "/services/fire-damage-repair/fire-damage-reconstruction/"
+ },
+ {
+  "slug": "pack-out-services",
+  "name": "Pack-out services",
+  "card": "Room-by-room inventory, careful packing, secure storage and a full pack-back once repairs are done.",
+  "parent": "contents-cleaning",
+  "path": "/services/contents-cleaning/pack-out-services/"
  }
 ]
