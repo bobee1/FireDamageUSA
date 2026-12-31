@@ -98,5 +98,12 @@
   "card": "Room-by-room inventory, careful packing, secure storage and a full pack-back once repairs are done.",
   "parent": "contents-cleaning",
   "path": "/services/contents-cleaning/pack-out-services/"
+ },
+ {
+  "slug": "smoke-deodorization",
+  "name": "Smoke deodorization",
+  "card": "Source removal, fogging, oxidizers, media blasting and sealing, checked so the odor does not come back.",
+  "parent": "smoke-odor-removal",
+  "path": "/services/smoke-odor-removal/smoke-deodorization/"
  }
 ]

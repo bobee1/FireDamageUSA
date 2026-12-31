@@ -34,7 +34,8 @@ Last updated: 2026-12-11
 - **Page 2/6 done:** House fire cleanup (`/services/fire-damage-cleanup/house-fire-cleanup/`), target "house fire cleanup" (590/mo), room-by-room guide. ~2,700 words vs ~1,860. Site total: 142 pages.
 - **Page 3/6 done:** Fire damage reconstruction (`/services/fire-damage-repair/fire-damage-reconstruction/`), target "fire damage reconstruction" (720/mo). ~2,300 words vs 851. Parent repair page retitled to avoid overlap. Site total: 143 pages.
 - **Page 4/6 done:** Pack-out services (`/services/contents-cleaning/pack-out-services/`), target "pack out services" (260/mo). ~2,200 words vs 754. Parent contents page retitled to avoid overlap. Site total: 144 pages.
-- **Next:** page 5/6, smoke deodorization (480/mo). Then smoke damage cleanup (SERP check vs smoke damage restoration first).
+- **Page 5/6 done:** Smoke deodorization (`/services/smoke-odor-removal/smoke-deodorization/`), target "smoke deodorization" (480/mo), process and methods. ~2,300 words vs 1,581. Site total: 145 pages.
+- **Next:** page 6/6, smoke damage cleanup (2,400/mo) — check Google results vs "smoke damage restoration" first; fallback commercial fire restoration (720/mo).
 - Semrush paused by owner; competitors found via Google results and measured in the browser.
 
 ## Previous — Build 7A-1 (2026-12-12): 6 new service pages
